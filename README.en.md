@@ -8,7 +8,7 @@ English | [简体中文](README.md)
 [![Release](https://img.shields.io/github/v/release/Ling-ye/Lingye_Agent?display_name=tag)](https://github.com/Ling-ye/Lingye_Agent/releases)
 [![Python](https://img.shields.io/badge/Python-3.10--3.13-blue.svg)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/Status-Beta-yellow.svg)](#project-status)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 ## Overview
 
@@ -159,4 +159,4 @@ Read the [contributing guide](CONTRIBUTING.md) before submitting code. Report se
 
 ## License
 
-[MIT License](LICENSE) © Lingye Agent Contributors
+[MITNC-1.0](LICENSE) © Lingye Agent Contributors

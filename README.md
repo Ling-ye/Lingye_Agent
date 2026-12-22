@@ -8,7 +8,7 @@
 [![Release](https://img.shields.io/github/v/release/Ling-ye/Lingye_Agent?display_name=tag)](https://github.com/Ling-ye/Lingye_Agent/releases)
 [![Python](https://img.shields.io/badge/Python-3.10--3.13-blue.svg)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/Status-Beta-yellow.svg)](#项目状态)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 ## 项目简介
 
@@ -159,4 +159,4 @@ python -m pip install -e ".[mcp]"
 
 ## License
 
-[MIT License](LICENSE) © Lingye Agent Contributors
+[MITNC-1.0](LICENSE) © Lingye Agent Contributors
